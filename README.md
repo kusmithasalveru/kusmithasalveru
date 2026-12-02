@@ -222,26 +222,34 @@ Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Net
 
 ---
 
-## THE END CREDITS · GitHub Activity
+## THE END CREDITS · Developer Analytics
 
 <div align="center">
 
-**A snapshot of my open-source work and development activity.**
+**A data-driven view of my GitHub activity, language mix, and coding rhythm.**
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kusmithasalveru&bg_color=0d1117&color=c9d1d9&line=e5132b&point=f4f1ec&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kusmithasalveru&theme=github_dark" width="100%" alt="GitHub contribution overview and activity timeline" />
 
 <table>
 <tr>
 <td align="center" width="50%">
-  <img src="https://github-readme-stats.vercel.app/api?username=kusmithasalveru&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e5132b&icon_color=e5132b&text_color=c9d1d9&rank_icon=github" height="165" alt="GitHub profile statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kusmithasalveru&theme=github_dark" width="100%" alt="Donut chart of languages across public repositories" />
 </td>
 <td align="center" width="50%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kusmithasalveru&layout=compact&hide_border=true&bg_color=0d1117&title_color=e5132b&text_color=c9d1d9" height="165" alt="Most used programming languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kusmithasalveru&theme=github_dark" width="100%" alt="Donut chart of languages by commit activity" />
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kusmithasalveru&theme=github_dark" width="100%" alt="GitHub profile statistics" />
+</td>
+<td align="center" width="50%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kusmithasalveru&theme=github_dark&utcOffset=5.5" width="100%" alt="GitHub coding activity by time of day" />
 </td>
 </tr>
 </table>
 
-<sub>Activity and repository metrics are generated from public GitHub data.</sub>
+<sub>Language charts represent GitHub-detected code in public repositories; they are not estimates of time spent using each language.</sub>
 
 </div>
 
