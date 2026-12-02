@@ -222,19 +222,26 @@ Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Net
 
 ---
 
-## THE END CREDITS · Contribution Timeline
+## THE END CREDITS · GitHub Activity
 
 <div align="center">
 
-**Every commit adds a pixel to the story.**
+**A snapshot of my open-source work and development activity.**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kusmithasalveru/kusmithasalveru/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kusmithasalveru/kusmithasalveru/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution graph animation" src="https://raw.githubusercontent.com/kusmithasalveru/kusmithasalveru/output/github-contribution-grid-snake-dark.svg" width="100%">
-</picture>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kusmithasalveru&bg_color=0d1117&color=c9d1d9&line=e5132b&point=f4f1ec&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
 
-<sub>Consistency over intensity · Building in public, one contribution at a time.</sub>
+<table>
+<tr>
+<td align="center" width="50%">
+  <img src="https://github-readme-stats.vercel.app/api?username=kusmithasalveru&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e5132b&icon_color=e5132b&text_color=c9d1d9&rank_icon=github" height="165" alt="GitHub profile statistics" />
+</td>
+<td align="center" width="50%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kusmithasalveru&layout=compact&hide_border=true&bg_color=0d1117&title_color=e5132b&text_color=c9d1d9" height="165" alt="Most used programming languages" />
+</td>
+</tr>
+</table>
+
+<sub>Activity and repository metrics are generated from public GitHub data.</sub>
 
 </div>
 
