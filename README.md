@@ -222,14 +222,19 @@ Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Net
 
 ---
 
-## THE END CREDITS · GitHub Activity
+## THE END CREDITS · Contribution Timeline
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kusmithasalveru&bg_color=07070a&color=f4f1ec&line=e5132b&point=ff8a9a&area=true&hide_border=true" alt="GitHub contribution activity" />
+**Every commit adds a pixel to the story.**
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kusmithasalveru&show_icons=true&hide_border=true&bg_color=07070a&title_color=ff3d5a&text_color=f4f1ec&icon_color=ff3d5a&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kusmithasalveru&layout=compact&hide_border=true&bg_color=07070a&title_color=ff3d5a&text_color=f4f1ec" alt="Top languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kusmithasalveru/kusmithasalveru/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kusmithasalveru/kusmithasalveru/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution graph animation" src="https://raw.githubusercontent.com/kusmithasalveru/kusmithasalveru/output/github-contribution-grid-snake-dark.svg" width="100%">
+</picture>
+
+<sub>Consistency over intensity · Building in public, one contribution at a time.</sub>
 
 </div>
 
