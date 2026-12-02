@@ -1,240 +1,248 @@
-<h1 align="center">Hi 👋, I'm Kusmitha Salveru</h1>
+<div align="center">
 
-<h3 align="center">
-Computer Science Undergraduate • Full Stack Developer • DevOps Enthusiast • Problem Solver
-</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:07070a,45:3a0712,100:e5132b&text=KUSMITHA%20SALVERU&fontColor=f4f1ec&fontSize=54&fontAlignY=42&desc=COMPUTER%20SCIENCE%20%E2%80%A2%20SOFTWARE%20ENGINEERING%20%E2%80%A2%20DEVOPS&descAlignY=63&descSize=15" alt="Kusmitha Salveru — The Series" />
+
+### THE DEVELOPER SERIES
+**Computer Science Undergraduate · Software Developer · Problem Solver**
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit%20Website-e5132b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.kusmithasalveru.in/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kusmithasalveru/)
+[![Email](https://img.shields.io/badge/EMAIL-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kusmithasalve@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kusmithasalveru)
+
+![Profile views](https://komarev.com/ghpvc/?username=kusmithasalveru&style=flat-square&color=e5132b&label=PROFILE+VIEWS)
+
+</div>
+
+---
+
+## THE PILOT · About Me
+
+I'm a **B.Tech Computer Science undergraduate at KL University (2023–2027)** with a **CGPA of 9.68**. I enjoy building practical software, strengthening my foundations in data structures and algorithms, and exploring how applications move from code to reliable deployments.
+
+My interests span **backend engineering, full-stack development, cloud computing, and DevOps**. I learn by building: designing APIs, connecting services, working with databases, and experimenting with automation and deployment workflows.
+
+- 🎓 B.Tech Computer Science — KL University
+- 💻 Primary programming language: **C++**
+- 🧩 Problem solving: **100+ LeetCode** and **200+ CodeChef** problems
+- ☁️ DevOps Intern at **Corgnetrix Global Solutions** (Aug–Oct 2025)
+- 🎯 Exploring system design, cloud computing, and machine learning
+
+---
+
+## THE ORIGINALS · Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ GigShield · 2026
+**AI · Parametric Insurance · Fraud Detection**
+
+An AI-powered parametric income-protection platform designed to deliver automated trigger-based payouts for gig workers.
+
+- Led **Team CodeSmart** during Guidewire DEVTrails 2026.
+- Built a React.js progressive web app for policy status and claim tracking.
+- Implemented Python fraud detection using **Isolation Forest** anomaly detection.
+
+`React.js` `Python` `Isolation Forest` `ML`
+
+[↗ View repository](https://github.com/kusmithasalveru/gigshield-devtrails-2026)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 EduConnect · 2025
+**Full Stack · EdTech · Spring Boot**
+
+A learning and mentorship platform with progress tracking, assignments, discussion forums, and automated PDF certificates.
+
+- Built course progress and assignment workflows.
+- Implemented JWT authentication and role-based access control.
+- Developed a React dashboard with analytics and PDF certificate generation.
+
+`Java` `Spring Boot` `JPA` `MySQL` `React` `JWT`
+
+[↗ View repository](https://github.com/kusmithasalveru/EduConnect)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💰 ChitMitra · 2024
+**Full Stack · Fintech · Automation**
+
+A digital chit-fund platform with contribution payments, wallet ledger, reverse auctions, and dividend calculations.
+
+- Designed relational data models and backend workflows.
+- Implemented JWT authentication and role-based access control.
+- Containerized with Docker and configured GitHub Actions CI/CD.
+
+`Java` `Spring Boot` `MySQL` `React` `Docker` `GitHub Actions`
+
+[↗ View repository](https://github.com/kusmithasalveru/CHIT_MITRA)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎙️ IsoVoice · 2026
+**System Audio · RNNoise · Windows**
+
+An offline Windows noise-suppression utility that brings voice isolation to calling applications.
+
+- Engineered a real-time C++ audio pipeline using RNNoise.
+- Integrated NAudio WASAPI microphone capture and virtual audio routing.
+- Built a Windows tray utility with one-click control and persistent settings.
+
+`C++` `RNNoise` `NAudio` `WASAPI`
+
+[↗ View repository](https://github.com/kusmithasalveru/Voice_isolation_for_Windows)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ Notebook to Pipeline · 2026
+**MLOps · Python · Reproducibility**
+
+A tool that transforms Jupyter notebooks into reproducible ML pipelines with automated runs, result tracking, and deployment artefacts.
+
+- Parses notebook cells and extracts inference code and dependencies.
+- Creates reproducible FastAPI prediction endpoints.
+- Uses MLflow for experiment tracking, model versioning, and artefact storage.
+- Containerizes the stack with Docker Compose.
+
+`Python` `FastAPI` `Docker` `MLflow`
+
+[↗ View repository](https://github.com/kusmithasalveru/Notebooks_to_Pipelines)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏪 MeraDukaan · 2025
+**Full Stack · Voice AI · Multi-service**
+
+A voice-first inventory management platform that helps shopkeepers manage stock through natural voice commands.
+
+- Supports English, Hindi, and Telugu voice interactions.
+- Uses Spring Boot for business workflows and PostgreSQL for persistence.
+- Integrates a FastAPI AI service for NLP intent parsing.
+- Implements tenant-scoped access and inventory ledger workflows.
+
+`Java 21` `Spring Boot` `React` `PostgreSQL` `FastAPI` `Docker`
+
+[↗ View repository](https://github.com/kusmithasalveru/MeraDukaan-Voice-based-inventory-management-system)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+[**Explore all projects on my portfolio →**](https://portfolio.kusmithasalveru.in/)
+
+</div>
+
+---
+
+## THE TOOLKIT · Technical Skills
+
+<div align="center">
+
+**Languages**  
+C++ · Python · Java
+
+**Frontend**  
+React.js · HTML · CSS
+
+**Backend**  
+Spring Boot · Node.js · FastAPI
+
+**Databases**  
+MySQL · PostgreSQL
+
+**Cloud, DevOps & Tools**  
+AWS · Azure · Docker · CI/CD · GitHub Actions · Git · Linux
+
+**Computer Science Fundamentals**  
+Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks
+
+</div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kusmithasalveru/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="https://github.com/kusmithasalveru">
-    <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-
-  <a href="mailto:Kusmithasalve@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-
-  <a href="https://leetcode.com/u/2300032520_klu/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-
-  <a href="https://www.codechef.com/users/klu_2300032520">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,react,html,css,spring,nodejs,fastapi,mysql,postgres,docker,aws,azure,githubactions,git,linux&perline=9" alt="Technologies and tools" />
 </p>
 
 ---
 
-<img align="right" alt="coding" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+## THE CREDENTIALS · Certifications
 
-## About Me
+| Certification | Issuer |
+|---|---|
+| [AWS Certified Cloud Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/df0a1a2409224533bfbe83139eac7524) | Amazon Web Services |
+| [Microsoft Certified: Azure Fundamentals (AZ-900)](https://www.certiport.com/portal/Pages/PrintTranscriptInfo.aspx?action=Cert&id=414&cvid=QjdVofpzcUtVTeP3aUMGog==) | Microsoft |
+| [MongoDB Associate Developer](https://www.credly.com/go/5AQ86OWm) | MongoDB |
+| [Salesforce Certified AI Associate](https://www.salesforce.com/trailblazer/jmrb00dnogjqnfvyy4) | Salesforce |
+| [Advanced Automation Professional](https://certificates.automationanywhere.com/3f082a70-e84e-4a65-9774-9eafd2f959d6#acc.7bWMf9Ks) | Automation Anywhere |
+| Wipro TalentNext Fullstack | Wipro |
+| [Oracle Cloud Infrastructure 2025 Certified Architect Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=011B242AA1B777508C812D0A6A34B24B3C2474B781061D714E0A0040A2ED6E0B) | Oracle |
+| [Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=A8292729F02E46351D657FB73FB4689FA02CBBD303871501EFB3E1B54887A9C7) | Oracle |
 
-- B.Tech Computer Science Student at **KL University**
-- CGPA: **9.71**
-- Interested in **Full Stack Development, Backend Engineering & DevOps**
-- Strong in **Problem Solving & Data Structures**
-- Passionate about building scalable real-world applications
-- Currently learning **Advanced Backend, Kubernetes & System Design**
-
----
-
-# Tech Stack
-
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=java,cpp,python" />
-</p>
-
-### Full Stack Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,spring,fastapi" />
-</p>
-
-### Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" />
-</p>
-
-### Cloud & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,jenkins,linux,git,nginx" />
-</p>
+[**View certificates and credentials →**](https://github.com/kusmithasalveru/Certifications)
 
 ---
 
-# Featured Projects
+## THE JOURNEY · Experience & Highlights
 
-## GigShield – AI-Based Fraud Detection System
+### DevOps Intern · Corgnetrix Global Solutions
+*Remote · August 2025 – October 2025*
 
-- Built scalable real-time income protection system for gig workers
-- Implemented fraud detection using Isolation Forest
-- Used Node.js, FastAPI, Redis & PostgreSQL
-- Automated trigger-based payout processing
+- Completed a three-month DevOps internship programme covering the software delivery lifecycle and development–operations collaboration.
+- Studied CI/CD principles, including automated build, testing, and deployment workflows.
+- Practised Git version control, Linux command-line operations, containerization concepts, and deployment automation.
 
-`Node.js` `FastAPI` `Redis` `PostgreSQL`
+### Selected Highlights
 
----
-
-## KL Surabhi – Scalable Event Management Platform
-
-- Developed platform supporting 100,000+ users
-- Optimized backend performance and scalability
-- Deployed on AWS with Nginx Load Balancing
-
-`AWS` `Nginx` `Backend`
+- **Guidewire DEVTrails 2026:** Led Team CodeSmart while building GigShield.
+- **Competitive programming:** 100+ LeetCode problems and 200+ CodeChef problems; CodeChef Bronze.
+- **Academic achievement:** CGPA 9.68 at KL University; GPA 10.0 in SSC.
+- **Innovation & events:** IDEATHON Qualifier, TechTrek Webathon, Surabhi 2025, and IoT Tech Expo 2023.
 
 ---
 
-## ChitMitra – Fintech Savings Platform
+## THE NEXT CHAPTER · Current Focus
 
-- Full-stack chit fund management application
-- Secure backend architecture
-- Integrated CI/CD pipelines for deployment
-
-`React` `Spring Boot` `Docker` `CI/CD`
-
----
-
-## EduConnect – Learning & Mentorship Platform
-
-- LMS platform with dashboards & discussion forums
-- JWT authentication using Spring Security
-- Responsive frontend with analytics dashboard
-
-`React` `Spring Boot` `JWT` `MySQL`
+- Strengthening backend engineering and API development.
+- Learning system design and scalable application architecture.
+- Exploring cloud infrastructure, containerization, and DevOps automation.
+- Building reproducible data and ML workflows.
+- Improving problem-solving through DSA practice.
 
 ---
 
-# Certifications
+## THE END CREDITS · GitHub Activity
 
-- **AWS Cloud Practitioner** — Built strong understanding of cloud computing, AWS core services and deployment fundamentals.
+<div align="center">
 
-- **Microsoft Azure AZ-900** — Learned Azure architecture, cloud concepts, networking, security and resource management.
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kusmithasalveru&bg_color=07070a&color=f4f1ec&line=e5132b&point=ff8a9a&area=true&hide_border=true" alt="GitHub contribution activity" />
 
-- **MongoDB Developer Associate** — Strengthened knowledge in NoSQL databases, document-based storage and scalable backend integration.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kusmithasalveru&show_icons=true&hide_border=true&bg_color=07070a&title_color=ff3d5a&text_color=f4f1ec&icon_color=ff3d5a&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kusmithasalveru&layout=compact&hide_border=true&bg_color=07070a&title_color=ff3d5a&text_color=f4f1ec" alt="Top languages" />
 
-- **Salesforce AI Associate** — Gained foundational understanding of AI concepts and Salesforce AI capabilities.
-
-- **Smart Interviews Bronze Certification** — Demonstrated strong problem-solving and coding fundamentals through competitive programming assessments.
-
-<p>
-  <a href="https://github.com/kusmithasalveru/Certifications/blob/main/AWS%20Cloud%20Practitioner.pdf">
-    <img src="https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  </a>
-
-  <a href="https://github.com/kusmithasalveru/Certifications/blob/main/AZ-900.pdf">
-    <img src="https://img.shields.io/badge/Azure-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-  </a>
-
-  <a href="https://github.com/kusmithasalveru/Certifications/blob/main/MongoDB%20Developer%20Associate.pdf">
-    <img src="https://img.shields.io/badge/MongoDB-Developer_Associate-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  </a>
-
-  <a href="https://github.com/kusmithasalveru/Certifications/blob/main/Cisco%20Networking%20Essentials.pdf">
-    <img src="https://img.shields.io/badge/Cisco-Networking_Essentials-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-  </a>
-
-  <a href="https://github.com/kusmithasalveru/Certifications/blob/main/Salesforce%20AI%20Associate.pdf">
-    <img src="https://img.shields.io/badge/Salesforce-AI_Associate-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
-  </a>
-
-  <a href="https://github.com/kusmithasalveru/Certifications/blob/main/Smart%20Interviews%20Bronze.pdf">
-    <img src="https://img.shields.io/badge/Smart_Interviews-Bronze_Problem_Solving-brown?style=for-the-badge"/>
-  </a>
-</p>
+</div>
 
 ---
 
-# Hackathons & Workshops
+<div align="center">
 
-- Participated in **Guidewire Hackathon 2026**, where I worked on an AI-powered fraud detection system for gig workers.
-- Built **GigShield**, a scalable backend-focused platform with real-time processing and automated workflows.
-- Attended Cloud & DevOps workshops focused on Docker, Jenkins, CI/CD and deployment practices.
-- Participated in technical ideathons and engineering workshops to improve problem-solving and software development skills.
+### TO BE CONTINUED…
 
-### Certificates Repository
+**Building · Learning · Shipping · Improving**
 
-<a href="https://github.com/kusmithasalveru/Certifications">
-  <img src="https://img.shields.io/badge/View-All_Certificates-blue?style=for-the-badge"/>
-</a>
+[![Portfolio](https://img.shields.io/badge/Watch%20My%20Series-Portfolio-e5132b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.kusmithasalveru.in/)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kusmithasalveru/)
+[![Email](https://img.shields.io/badge/Write%20to%20Me-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kusmithasalve@gmail.com)
 
----
-
-# Competitive Programming
-
-- Regularly solving problems on LeetCode and CodeChef to strengthen problem-solving and DSA skills.
-- Focused on improving logical thinking, coding efficiency and interview preparation.
-- Earned **Smart Interviews Bronze Certification** in Problem Solving.
-
-<p align="left">
-  <a href="https://leetcode.com/u/2300032520_klu/">
-    <img src="https://img.shields.io/badge/LeetCode-100%2B_Problems-orange?style=for-the-badge&logo=leetcode"/>
-  </a>
-
-  <a href="https://www.codechef.com/users/klu_2300032520">
-    <img src="https://img.shields.io/badge/CodeChef-200%2B_Problems-brown?style=for-the-badge&logo=codechef"/>
-  </a>
-
-  <a href="https://github.com/kusmithasalveru/Certifications/blob/main/Smart%20Interviews%20Bronze.pdf">
-    <img src="https://img.shields.io/badge/Smart_Interviews-Bronze_Certificate-gold?style=for-the-badge"/>
-  </a>
-</p>
-
----
-
-
-# GitHub Contributions
-
-- Consistently building projects and improving development skills through hands-on practice.
-- Focused on backend development, scalable systems and DevOps workflows.
-- Actively maintaining repositories and improving problem-solving through coding practice.
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kusmithasalveru&theme=tokyonight"/>
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=kusmithasalveru&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-  <img width="37%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kusmithasalveru&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-
-
----
-
-# Current Focus
-
-- Backend Engineering
-- Cloud & DevOps
-- System Design
-- Full Stack Development
-- Open Source Contributions
-- Scalable Application Development
-
----
-
-# Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/kusmithasalveru/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-
-  <a href="mailto:Kusmithasalve@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/>
-  </a>
-
-  <a href="https://github.com/kusmithasalveru">
-    <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kusmithasalveru&label=Profile%20Views&color=0e75b6&style=flat"/>
-</p>
+</div>
