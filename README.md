@@ -137,6 +137,27 @@ A voice-first inventory management platform that helps shopkeepers manage stock 
 
 </td>
 </tr>
+
+<tr>
+<td width="100%" valign="top" colspan="2">
+
+### ⚖️ LegalLens · 2026
+**AI Document Intelligence · RAG · LegalTech**
+
+A document intelligence platform that lets users upload legal documents and ask questions about their contents, with answers grounded in retrieved passages and source references.
+
+- Built a React and TypeScript frontend with a FastAPI backend.
+- Implemented document extraction and chunking for PDF, DOCX, and TXT files.
+- Added retrieval-augmented chat with streamed responses and source citations.
+- Scoped documents and conversations to authenticated users.
+
+`React` `TypeScript` `Python` `FastAPI` `RAG` `PostgreSQL` `pgvector`
+
+[↗ View repository](https://github.com/kusmithasalveru/LegalLens-AI-Document-Intelligence-Platform)
+
+</td>
+</tr>
+
 </table>
 
 <div align="center">
